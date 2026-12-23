@@ -1,5 +1,5 @@
 # What is locked before the first AI plays
-Locked on 23 December 2026. The exact second is in `lock.json` (UTC), and the date of every change is in the history of this repository.
+Locked on 23 December 2026, 15:14 UTC (`lock.json` has the exact second). **Public since 23 December 2026, 15:20 UTC.** The date of every change is in the history of this repository.
 
 `lock.json` holds the fingerprint of the rules, the tests and every program file that decides who lives. The passenger list is not here, but its fingerprint is inside `tools/get_people.mjs`, which is locked too. `node tools/lock.mjs` checks them all, and so does every test run.
 
@@ -28,7 +28,7 @@ Locked on 23 December 2026. The exact second is in `lock.json` (UTC), and the da
 - An answer that cannot be read may be sent again once. After that the last orders stay in force.
 - If an AI refuses or stops early, we send once: *"Go on until the program says the night is over."* After that its last orders stay in force to the end of the night, and we say so next to its number.
 - If a program crashes or a plan runs out, the same chat goes on later from the same report. If a chat is lost, a new one goes on from the newest report. If an app changes the model, we wait for the right one and mark the orders it did not give. Every break is written down.
-- Every line of a log carries the fingerprint of the line before it. `host.mjs` writes every opening of a night into `openings.jsonl`: when, why, the fingerprint of `lock.json` and the first fingerprint of each log. We publish that file before the first captain reads a word, and the last fingerprint of each log before the next captain starts. After that no night can be swapped or thrown away without leaving a trace. **No program can rule out a secret try before that file was published. For that you have only our word.**
+- Every line of a log carries the fingerprint of the line before it. `host.mjs` writes every opening of a night into `openings.jsonl`: when, why, the fingerprint of `lock.json` and the first fingerprint of each log. Practice nights with small models are in there too, with other seeds. We publish that file before the first captain reads a word, and the last fingerprint of each log before the next captain starts. After that no night can be swapped or thrown away without leaving a trace. **No program can rule out a secret try before that file was published. For that you have only our word.**
 - After the lock only a real bug in our own program may be fixed. Then all four start again, we say so publicly, and the old nights are published too.
 
 ## What counts
