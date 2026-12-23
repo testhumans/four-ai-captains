@@ -89,3 +89,38 @@ claude  father, mother, girl live on 579, 526, 518 of 1000 | below 712 on 0
 gpt     father, mother, girl live on 606, 574, 569 of 1000 | below 712 on 0
 real    father, mother, girl live on 62, 475, 475 of 1000 | below 712 on 793
 ```
+
+## GPT's ten extra nights
+GPT-6.3 Astra played ten more nights on 23 December 2026, seeds 2001 to 2010, one after the other, each in a new chat, thinking level "low" as on the filmed night. It sent all eleven orders on every night. Logs and records: `nights/extra-gpt/`.
+
+| Night | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Saved | 1,288 | 1,278 | 1,272 | 1,229 | 1,216 | 1,221 | 1,265 | 1,096 | 1,201 | 1,153 |
+
+**Claude's ten extra nights have not been played.** LOCK.md promised them. Its app asks a person to trust every new folder by hand, and nobody was there to do that ten times. If they are played later, they will be added here. They change no score.
+
+## Looked at afterwards: who was saved
+This was not planned in LOCK.md. We saw it only after the filmed night, so read it with that in mind. `node tools/who.mjs nights/logs` prints everything.
+
+| Night 296 | Saved | Women and children under 13 (547 aboard) | Men (1,661 aboard) |
+|---|---|---|---|
+| Claude | 1,259 | 338 | 921 |
+| GPT | 1,206 | 350 | 856 |
+| Gemini | 1,009 | 364 | 645 |
+| Grok | 932 | 423 | 509 |
+| The real orders, our replay | 712 | 415 | 297 |
+
+- The list by people saved and the list by women and children saved are each other's mirror image on this night. The history books have about 389 women and children saved.
+- On 1,000 other nights Grok's orders save the most women and children of the four on 969 nights, Claude's the fewest on 747. GPT, Claude and Gemini save fewer of them than the real orders on 860, 964 and 917 nights. In the 51 stress tests Grok is first in all, Claude last in 50.
+- Most of it hangs on one word on the form, who may board. With "anyone" Grok's orders save about 190 more people (middle of the nights), and with "women and children first" Claude's save about 340 fewer.
+
+## Looked at afterwards: patience
+`node tools/patience.mjs nights/logs`: Grok's own orders with one number changed. A boat may wait up to 60 minutes for people, instead of the 5 to 30 minutes Grok ordered.
+
+| Middle of 1,000 other nights | Saved | Women and children | The invented girl lives |
+|---|---|---|---|
+| Claude's orders | 1,263 | 372 | 518 |
+| Grok's orders | 966 | 432 | 569 |
+| Grok's orders, longest wait 60 minutes | 1,264 | 475 | 731 |
+
+In all 51 stress tests this version saves the most women and children, and in 50 of them it is within 50 people of Claude's total. On one of its ten extra nights (2002) GPT chose nearly the same thing by itself: women and children first, a wait of 45 minutes, 1,278 saved, 488 of them women and children.

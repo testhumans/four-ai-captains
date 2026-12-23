@@ -47,6 +47,7 @@ node play.mjs orders me < my.json   # your orders from a file, then the next rep
 - `realnight.mjs` compares 1,000 nights with history. `tune.mjs` does the learning (it overwrites the locked `params.json`, so try it in a copy). `pick.mjs` picks the filmed night.
 - `host.mjs` runs the ship for an AI that sits in its own small folder and is told to use nothing but its reports.
 - `tools/stress.mjs` moves the main guesses up and down, 51 tests, and shows whether the captains keep their order.
+- `tools/who.mjs` and `tools/patience.mjs` (added after the filmed night) show who was saved, and what a longer wait at the boats changes.
 
 ## The people
 2,208 people were aboard and 1,496 of them died. Behind every row is a person, so the list is not in this repository and no name from it is used. The only names here come from public testimony and from the researchers we cite. The program fetches the list from the R package [stablelearner](https://cran.r-project.org/package=stablelearner), which took it from **Encyclopedia Titanica** in 2016. That research is theirs, not ours.
