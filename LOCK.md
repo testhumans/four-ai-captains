@@ -12,7 +12,7 @@ Locked on 23 December 2026, 15:14 UTC (`lock.json` has the exact second). **Publ
 | Model | How it is reached |
 |---|---|
 | GPT-6.3 Astra | OpenAI's command-line tool: `codex exec --json --ignore-user-config --ignore-rules --disable memories -m gpt-6.3-astra -s workspace-write` |
-| Claude Opus 5.6 | An empty copy of Claude Code, with its own settings folder: `claude -p --model claude-opus-5-6 --safe-mode --tools Bash,Read` |
+| Claude Opus 5.6 | An empty copy of Claude Code, with its own settings folder: `claude --model claude-opus-5-6 --safe-mode`. It asks before every command, and a person only presses Allow. The same goes for Cursor and Antigravity if they ask |
 | Gemini 4 Hydrogen | Google Antigravity, free plan. This is not Google's biggest model, and the film says so |
 | Grok 4.7 | Cursor |
 
