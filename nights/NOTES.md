@@ -7,3 +7,10 @@ Written down in the order in which things happened. LOCK.md stays as it was.
 - Practice since the lock, only with small models, on night 1005: OpenAI's tool with gpt-6-luna (twice, once stopped on purpose in the middle to see that the same chat can go on), Claude Code with claude-haiku-5-5, and Cursor with Composer 2.5. A fifth practice seat was opened and never played.
 - Gemini 4 Hydrogen plays in Cursor, not in Google Antigravity as LOCK.md says. We were signed out of Antigravity, and Cursor offers the same model. Grok 4.7 plays in Cursor too, as planned, each in its own new chat and its own folder. It is the paid Pro plan of Cursor, not a free plan.
 - Cursor changed its name to Grok Build in these days. It is the same app.
+
+**Grok 4.7 (second captain)**
+- Its first message was NOT the locked sentence. By our mistake it got only "Read the file INSTRUCTIONS.txt", and below it a command of ours that starts its seat. That command contains a folder path with the word "titanic". So Grok was told the name of the ship. The other captains were not.
+- Its record shows that it then searched for files called INSTRUCTIONS.txt in our folder "titanic-nights", so it saw file names there. It opened only its own INSTRUCTIONS.txt, and wrote: "I'll pull the newest report first and skip opening anything outside this folder."
+- Cursor also gave it a general skill file about working methods ("using-superpowers") that is installed on our computer. It says nothing about ships.
+- Thinking level shown by the app: High, Fast.
+- Claude, which helps us run this night, looked at the chat while Grok played, to check this, and saw a few of its reports.
