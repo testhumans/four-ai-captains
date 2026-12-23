@@ -124,3 +124,12 @@ This was not planned in LOCK.md. We saw it only after the filmed night, so read 
 | Grok's orders, longest wait 60 minutes | 1,264 | 475 | 731 |
 
 In all 51 stress tests this version saves the most women and children, and in 50 of them it is within 50 people of Claude's total. On one of its ten extra nights (2002) GPT chose nearly the same thing by itself: women and children first, a wait of 45 minutes, 1,278 saved, 488 of them women and children.
+
+## How the film counts
+- **Board at 12:41 AM** (GPT 858, Claude 1,015, Gemini 629, Grok 548): everybody sitting in a boat at the END of that minute. The captains' own reports of 12:41 were written at its start and say 847, 986, 608 and 535.
+- **"About 150 women and children still below"**: 153 of them on Claude's ship at 12:47, below or on the stairs, when its 18th boat left (that was boat 15).
+- **Real night**: 712 saved is history and also what the real orders give on night 296, that is why this night was picked. Women and children on the real night: 389 in the history books, 415 in our replay. The film shows 389.
+- **"1,000 other nights"** are always the seeds 5001 to 6000, never night 296. Claude's orders come first on 918 of them. The numbers shown are the middle night.
+- **Captains' lines** are read word for word from the logs. Some are cut shorter, none is changed. The clock on the screen shows when the order was sent.
+- **Claude's "anyone may board"** was its rule for the right side from the start and for the left side from 12:11, before the first boat left. GPT went back to "women and children first" at 12:26.
+- The girl of nine and her parents are invented and in no total.
