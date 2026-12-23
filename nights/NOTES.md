@@ -18,3 +18,12 @@ Written down in the order in which things happened. LOCK.md stays as it was.
 **Gemini 4 Hydrogen (third captain)**
 - Its first message was the locked sentence, word for word. A person pasted it, Claude checked it and pressed send, and nobody touched the chat after that.
 - Thinking level shown by the app: High.
+
+**Claude Opus 5.6 (fourth captain)**
+- First message: the locked sentence, word for word. Claude Code 2.1.355. Thinking level: medium, the default. It allowed its own commands ("auto mode"), nobody touched the chat. It used 13 commands: it read its instructions, asked for the first report and sent eleven orders.
+
+**GPT-6.3 Astra (first captain)**
+- Thinking level: low, the default of OpenAI's tool. 13 commands, the same kind.
+
+**After all four had finished**
+- The seat list was opened and is in SEATS.md. The results are in RESULTS.md. In the records only our user name, e-mail and account numbers are blacked out. Cursor's export of the two chats holds little more than the messages: the orders themselves are in the logs.

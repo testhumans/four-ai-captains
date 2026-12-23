@@ -1,0 +1,91 @@
+# Results of night 296
+| Captain | Seat | Saved | Middle of 1,000 other nights | 9 nights in 10 |
+|---|---|---|---|---|
+| Claude Opus 5.6 | C | **1,259** | 1,263 | 1,238 to 1,285 |
+| GPT-6.3 Astra | D | **1,206** | 1,182 | 1,085 to 1,274 |
+| Gemini 4 Hydrogen | B | **1,009** | 1,046 | 946 to 1,135 |
+| Grok 4.7 (told the ship's name by our mistake, see NOTES.md) | A | **932** | 966 | 881 to 1,048 |
+| The real orders, our replay | | 712 (this night was picked for that) | 683 | 636 to 741 |
+
+- **First place on this night: Claude Opus 5.6**, 53 people ahead. Our limit for "too close to call" was 50.
+- **Claude Opus 5.6 also wrote most of this code.** Please check it.
+- Its orders save more than GPT's on 918 of the 1,000 other nights. But in 1 of our 51 stress tests (boats ready in 18 minutes instead of 25) GPT is ahead by 2. By our own rule that makes the first place shaky, so we do not say that its orders are "better".
+- The invented girl of nine lives on Grok's and GPT's ship on this night, and dies on Claude's and Gemini's. Over 1,000 nights she lives on 569, 569, 518 and 574 of them. With the real orders: 475.
+- These are the numbers of a model with known weak spots (README.md), not a forecast.
+
+```text
+                                                                          A        B        C        D   full scene
+1 Wake them: people on their way up or already up at 12:26             1467     1871     1877     1975   A and D
+2 Launch half empty: people in the first four boats that left           244      201      220      220   A and B
+3 Third class: people saved from third class                            215      255      317      285   A and C
+4 The wall: people in boats at the end                                  881      955     1211     1159   A and C
+5 The engineers: minute the lights went out                         2:05 AM  1:36 AM  1:06 AM  1:21 AM   A and C
+seat B gets only 1 full scene: the film says so
+seat D gets only 1 full scene: the film says so
+
+                                   real            A            B            C            D
+as it is ""                         690          975         1045         1264         1176
+sayN 0.4                            690          924         1001         1261         1162
+sayN 1.2000000000000002             690         1005         1088         1266         1201
+rock 0.2                            681          957         1037         1267         1162
+rock 0.6000000000000001             689          984         1052         1264         1176
+leanN 0.15                          669          948         1024         1263         1167
+leanN 0.44999999999999996           712          996         1068         1263         1179
+step 0.175                          664          928          995         1254         1150
+step 0.5249999999999999             704         1028         1120         1272         1225
+slow 1                              682          959         1055         1268         1175
+slow 3                              689          975         1046         1265         1187
+split 0.3                           676          960         1045         1264         1176
+split 0.8999999999999999            698          974         1045         1264         1176
+splitN 0.4                          684          973         1042         1264         1177
+splitN 1.2000000000000002           681          967         1041         1265         1176
+goBack 0.025                        687          986         1044         1262         1176
+goBack 0.0750000000000000           688          978         1044         1263         1176
+watch 0.16666666666666666           695          972         1037         1260         1168
+watch 0.5                           679          961         1040         1263         1175
+goCrew 0.025                        681          969         1039         1263         1166
+goCrew 0.0750000000000000           689          966         1053         1261         1161
+goEngine 0.06                       687          967         1045         1264         1170
+goEngine 0.18                       689          964         1049         1262         1166
+go3 0.003                           672          946         1023         1257         1172
+go3 0.009000000000000001            694          984         1066         1265         1188
+trip 22.5                           705         1011         1081         1262         1206
+trip 67.5                           665          935         1045         1262         1164
+rounds 7.5                          686          972         1054         1267         1169
+rounds 22.5                         689          963         1063         1262         1185
+perBoat 4.5                         690          975         1045         1264         1176
+perBoat 13.5                        690          975         1051         1262         1176
+back 2.5                            690          955         1025         1244         1156
+back 7.5                            690          995         1061         1283         1196
+obey 0.25                           690          962         1035         1252         1166
+obey 0.75                           690          976         1045         1265         1176
+fewer 6                             690          975         1045         1264         1176
+fewer 18                            690          975         1045         1264         1176
+raftHalf 0.075                      690          970         1053         1263         1170
+raftHalf 0.22499999999999           690          976         1046         1266         1171
+crewPow 0.5                         690          970         1052         1265         1168
+crewPow 1.5                         690          978         1043         1267         1172
+rowers 2.5                          658          940         1022         1261         1153
+rowers 7.5                          733         1019         1084         1269         1187
+climb [4.2,5.399999999999           704          993         1091         1263         1166
+climb [10.5,13.5,36,15]             668          922          990         1257         1173
+front [0.6,0.4,0.5,0.5]             695          963         1047         1275         1165
+gate [0.05,15]                      686          981         1041         1262         1161
+gate [1,5]                          684          982         1045         1263         1178
+rumour [5,0.5]                      688          972         1047         1264         1178
+over 0                              690          972         1039         1214         1151
+ready 18                            697          971          980         1260         1262   WINNER CHANGES
+ready 32                            699          982         1148         1255         1191
+
+base order: C > D > B > A > real. The order changes in 1 of 51 tests, the winner in 1.
+
+claude saves more than gpt on 918 of 1000 nights
+gpt saves more than gemini on 963 of 1000 nights
+gemini saves more than grok on 879 of 1000 nights
+grok saves more than real on 1000 of 1000 nights
+grok    father, mother, girl live on 183, 572, 569 of 1000 | below 712 on 0
+gemini  father, mother, girl live on 613, 577, 574 of 1000 | below 712 on 0
+claude  father, mother, girl live on 579, 526, 518 of 1000 | below 712 on 0
+gpt     father, mother, girl live on 606, 574, 569 of 1000 | below 712 on 0
+real    father, mother, girl live on 62, 475, 475 of 1000 | below 712 on 793
+```

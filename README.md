@@ -2,7 +2,7 @@
 
 The code behind a film by **Test Humans**: the Titanic sinks four times, on the same night, with the same people aboard. Each time a different AI gives the captain's orders. The number to look at is how many people live. On the real night it was 712.
 
-**Status: the rules are locked. None of the four AIs has played yet.** What is locked, and since when, is in [LOCK.md](LOCK.md).
+**Status: all four AIs have played, once each, on 23 December 2026.** Results: [nights/RESULTS.md](nights/RESULTS.md). What happened, with our mistakes: [nights/NOTES.md](nights/NOTES.md). What was locked before: [LOCK.md](LOCK.md).
 
 ## What this is
 A small program that plays the night of 14 April 1912 in steps of one minute, for 2,208 people. They hear the news, decide, climb, and step into a boat when the ship feels wrong enough. Boats need crew and time. The captain only gives orders.
