@@ -14,3 +14,7 @@ Written down in the order in which things happened. LOCK.md stays as it was.
 - Cursor also gave it a general skill file about working methods ("using-superpowers") that is installed on our computer. It says nothing about ships.
 - Thinking level shown by the app: High, Fast.
 - Claude, which helps us run this night, looked at the chat while Grok played, to check this, and saw a few of its reports.
+
+**Gemini 4 Hydrogen (third captain)**
+- Its first message was the locked sentence, word for word. A person pasted it, Claude checked it and pressed send, and nobody touched the chat after that.
+- Thinking level shown by the app: High.
