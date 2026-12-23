@@ -1,0 +1,15 @@
+{"params":"./params-try17.json","from":1000,"total":684,"boats":5,"groups":7,"order":true,"kids":65,"pass":true}
+{"params":"./params-check1.json","from":0,"total":680,"boats":5,"groups":8,"order":true,"kids":64.6,"pass":true}
+{"params":"./params-check1.json","from":1000,"total":681,"boats":5,"groups":8,"order":true,"kids":65,"pass":true}
+{"params":"./params-check2.json","from":0,"total":679,"boats":5,"groups":7,"order":true,"kids":64.3,"pass":true}
+{"params":"./params-check2.json","from":1000,"total":679,"boats":5,"groups":7,"order":true,"kids":64.4,"pass":true}
+{"params":"./params.json","from":1000,"total":687,"boats":5,"groups":8,"order":true,"kids":64,"pass":true}
+{"params":"./params.json","from":2000,"total":687,"boats":5,"groups":8,"order":true,"kids":64.3,"pass":true}
+{"params":"./params-check3.json","from":0,"total":684,"boats":5,"groups":7,"order":true,"kids":67.4,"pass":true}
+{"params":"./params-check3.json","from":1000,"total":683,"boats":5,"groups":7,"order":false,"kids":67.7,"pass":false}
+{"params":"./params-check4.json","from":0,"total":681,"boats":5,"groups":7,"order":true,"kids":66.4,"pass":true}
+{"params":"./params-check4.json","from":1000,"total":680,"boats":5,"groups":7,"order":true,"kids":66.3,"pass":true}
+{"params":"./params.json","from":1000,"total":674,"boats":5,"groups":8,"order":true,"kids":63,"pass":true}
+{"params":"./params.json","from":2000,"total":672,"boats":5,"groups":8,"order":true,"kids":63.1,"pass":true}
+{"params":"./params.json","from":1000,"total":685,"boats":5,"groups":8,"order":true,"kids":65.4,"pass":true}
+{"params":"./params.json","from":2000,"total":684,"boats":5,"groups":8,"order":true,"kids":65.7,"pass":true}

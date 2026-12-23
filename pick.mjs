@@ -1,0 +1,5 @@
+// Picks the filmed night by a rule fixed beforehand: with the real orders and the invented family aboard, the first of 1,000 nights whose count comes closest to the real 712. No AI plays before this.
+import { existsSync, writeFileSync } from 'node:fs'; import { run } from './src/sim.js'; import { realNight } from './src/orders.js'; import { tally } from './src/family.js'; import { world } from './src/host.js';
+let best = null, exact = 0; const v = []; for (let seed = 1; seed <= 1000; seed++) { const set = seed % world.sets.length, p = world.sets[set], t = tally(run({ people: world.people, seed, schedule: realNight(p), params: p })); v.push(t.saved); if (t.saved === 712) exact++; if (!best || Math.abs(t.saved - 712) < Math.abs(best.saved - 712)) best = { seed, set, saved: t.saved }; }
+v.sort((a, b) => a - b); const F = { ...best, rule: 'first of nights 1 to 1,000 whose count with the real orders comes closest to 712, invented family aboard but not counted', middleOf1000: (v[499] + v[500]) / 2, nightsThatHitExactly: exact };
+writeFileSync(new URL('./filmed.json', import.meta.url), JSON.stringify(F, null, 1) + '\n'); console.log(F);

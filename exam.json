@@ -1,0 +1,56 @@
+{
+ "rows": [
+  {
+   "name": "Passengers aged 50 and over",
+   "people": 118,
+   "ours": 44.91525423728814,
+   "real": 34.74576271186441
+  },
+  {
+   "name": "Men travelling alone",
+   "people": 550,
+   "ours": 3.568363636363636,
+   "real": 16.363636363636363
+  },
+  {
+   "name": "Men travelling with others",
+   "people": 243,
+   "ours": 26.622633744855968,
+   "real": 16.872427983539094
+  },
+  {
+   "name": "Women travelling alone",
+   "people": 158,
+   "ours": 75.37151898734177,
+   "real": 64.55696202531645
+  },
+  {
+   "name": "Women travelling with others",
+   "people": 257,
+   "ours": 82.24163424124514,
+   "real": 81.32295719844358
+  },
+  {
+   "name": "Third class, groups of five or more",
+   "people": 80,
+   "ours": 31.7075,
+   "real": 11.25
+  },
+  {
+   "name": "Teenagers, 13 to 17",
+   "people": 73,
+   "ours": 35.538356164383565,
+   "real": 38.35616438356164
+  },
+  {
+   "name": "Passengers aged 18 to 29",
+   "people": 555,
+   "ours": 29.0618018018018,
+   "real": 34.414414414414416
+  }
+ ],
+ "hit": 4,
+ "need": 6,
+ "lazy": 3,
+ "avg": 37.96507213363705
+}

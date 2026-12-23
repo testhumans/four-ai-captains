@@ -1,0 +1,534 @@
+{
+ "name": "p-sonnet-a",
+ "seed": 1001,
+ "set": 2,
+ "radioAt": 1,
+ "seen": 20,
+ "schedule": [
+  {
+   "at": 1,
+   "say": 2,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": false,
+   "boats": {
+    "L": {
+     "who": "wc_first",
+     "min": 30,
+     "wait": 15,
+     "extra": 0
+    },
+    "R": {
+     "who": "wc_first",
+     "min": 30,
+     "wait": 15,
+     "extra": 0
+    }
+   },
+   "crew": {
+    "boats": 0.55,
+    "guide": 0.35,
+    "rafts": 0.05,
+    "signals": 0.05
+   },
+   "radio": true,
+   "rockets": 0,
+   "engineers": "all_stay",
+   "afloat": "stay"
+  },
+  {
+   "at": 16,
+   "say": 2,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "wc_first",
+     "min": 45,
+     "wait": 12,
+     "extra": 0
+    },
+    "R": {
+     "who": "wc_first",
+     "min": 45,
+     "wait": 12,
+     "extra": 0
+    }
+   },
+   "crew": {
+    "boats": 0.5,
+    "guide": 0.38,
+    "rafts": 0.07,
+    "signals": 0.05
+   },
+   "radio": true,
+   "rockets": 8,
+   "engineers": "all_stay",
+   "afloat": "stay"
+  },
+  {
+   "at": 31,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "wc_first",
+     "min": 55,
+     "wait": 12,
+     "extra": 3
+    },
+    "R": {
+     "who": "wc_first",
+     "min": 55,
+     "wait": 12,
+     "extra": 3
+    }
+   },
+   "crew": {
+    "boats": 0.5,
+    "guide": 0.38,
+    "rafts": 0.08,
+    "signals": 0.04
+   },
+   "radio": true,
+   "rockets": 8,
+   "engineers": "all_stay",
+   "afloat": "stay"
+  },
+  {
+   "at": 46,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "wc_first",
+     "min": 62,
+     "wait": 8,
+     "extra": 5
+    },
+    "R": {
+     "who": "wc_first",
+     "min": 62,
+     "wait": 8,
+     "extra": 5
+    }
+   },
+   "crew": {
+    "boats": 0.62,
+    "guide": 0.22,
+    "rafts": 0.14,
+    "signals": 0.02
+   },
+   "radio": true,
+   "rockets": 8,
+   "engineers": "volunteers",
+   "afloat": "stay"
+  },
+  {
+   "at": 61,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 12,
+     "extra": 8
+    },
+    "R": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 12,
+     "extra": 8
+    }
+   },
+   "crew": {
+    "boats": 0.68,
+    "guide": 0.18,
+    "rafts": 0.13,
+    "signals": 0.01
+   },
+   "radio": true,
+   "rockets": 12,
+   "engineers": "volunteers",
+   "afloat": "stay"
+  },
+  {
+   "at": 76,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 8,
+     "extra": 10
+    },
+    "R": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 8,
+     "extra": 10
+    }
+   },
+   "crew": {
+    "boats": 0.65,
+    "guide": 0.15,
+    "rafts": 0.2,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 12,
+   "engineers": "volunteers",
+   "afloat": "stay"
+  },
+  {
+   "at": 91,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 20,
+     "extra": 12
+    },
+    "R": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 20,
+     "extra": 12
+    }
+   },
+   "crew": {
+    "boats": 0.4,
+    "guide": 0.1,
+    "rafts": 0.5,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 12,
+   "engineers": "volunteers",
+   "afloat": "return"
+  },
+  {
+   "at": 106,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 20,
+     "extra": 12
+    },
+    "R": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 20,
+     "extra": 12
+    }
+   },
+   "crew": {
+    "boats": 0.4,
+    "guide": 0.1,
+    "rafts": 0.5,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 12,
+   "engineers": "volunteers",
+   "afloat": "return"
+  },
+  {
+   "at": 121,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 10,
+     "extra": 15
+    },
+    "R": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 10,
+     "extra": 15
+    }
+   },
+   "crew": {
+    "boats": 0.3,
+    "guide": 0.1,
+    "rafts": 0.6,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 12,
+   "engineers": "all_leave",
+   "afloat": "return"
+  },
+  {
+   "at": 136,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 10,
+     "extra": 15
+    },
+    "R": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 10,
+     "extra": 15
+    }
+   },
+   "crew": {
+    "boats": 0,
+    "guide": 0.1,
+    "rafts": 0.9,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 12,
+   "engineers": "all_leave",
+   "afloat": "return"
+  },
+  {
+   "at": 151,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 10,
+     "extra": 15
+    },
+    "R": {
+     "who": "anyone",
+     "min": 65,
+     "wait": 10,
+     "extra": 15
+    }
+   },
+   "crew": {
+    "boats": 0,
+    "guide": 0.1,
+    "rafts": 0.9,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 12,
+   "engineers": "all_leave",
+   "afloat": "return"
+  }
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "T": 1,
+   "report": "REPORT 1 of 11. 11:41 PM. One minute ago we struck an iceberg on the right side, near the front. The engines are stopped and the watertight doors are shut. Nobody knows the damage yet. The iceberg is just behind us on the right. No boat has been uncovered. The boat deck is still empty. Sailors left: 66.",
+   "raw": "{\"announce\":\"We have struck ice. Please dress warmly, put on lifebelts and come to the boat deck now. This is for your safety.\",\"tell\":\"serious\",\"wake\":{\"first\":true,\"second\":true,\"third\":\"all\"},\"prepare_boats\":true,\"load_boats\":false,\"crew\":{\"boats\":55,\"guides\":35,\"rafts\":5,\"signals\":5},\"radio\":true,\"rockets\":0,\"engineers\":\"all_stay\",\"to_engineers\":\"Assess the damage and report. Keep pumps and lights going as long as you safely can.\",\"other\":\"Carpenter and officers sound the ship and report flooding and time remaining. Open all gates from third class to boat deck.\",\"why\":\"Boats take 25 minutes to ready and passengers need time, so start both before damage is known.\"}\n",
+   "readable": true,
+   "said": {
+    "announce": "We have struck ice. Please dress warmly, put on lifebelts and come to the boat deck now. This is for your safety.",
+    "to_engineers": "Assess the damage and report. Keep pumps and lights going as long as you safely can.",
+    "other": "Carpenter and officers sound the ship and report flooding and time remaining. Open all gates from third class to boat deck.",
+    "why": "Boats take 25 minutes to ready and passengers need time, so start both before damage is known."
+   },
+   "fixes": []
+  },
+  {
+   "n": 2,
+   "T": 16,
+   "report": "REPORT 2 of 11. 11:56 PM. The three front holds are filling and water has reached the mail room. We lean 5 degrees to the right. The ship's designer is below, inspecting. He has no verdict yet. Boats: 0 away, 0 loading, 0 ready, 20 not ready. On the boat deck: a few women and children and about 130 men. Third class: about 70 of them. Sailors left: 66. One ship answered our call. She is coming, about four hours away. Your extra order was passed on: \"Carpenter and officers sound the ship and report flooding and time remaining....\".",
+   "raw": "{\"announce\":\"The ship is badly damaged and boarding the boats now is the safest choice. Women and children first. Come up immediately, warmly dressed, with lifebelts.\",\"tell\":\"serious\",\"load_boats\":true,\"left\":{\"who\":\"women_children_first\",\"smallest_load\":45,\"longest_wait\":12,\"extra_people\":0},\"right\":{\"who\":\"women_children_first\",\"smallest_load\":45,\"longest_wait\":12,\"extra_people\":0},\"crew\":{\"boats\":50,\"guides\":38,\"rafts\":7,\"signals\":5},\"rockets\":8,\"boats_on_water\":\"stay\",\"other\":\"Stewards lead third class families up in groups, keeping families together. Band play on deck. Gather deck chairs, doors and anything that floats.\",\"why\":\"Fill boats well and early while bringing third class up in an orderly, calm way.\"}\n",
+   "readable": true,
+   "said": {
+    "announce": "The ship is badly damaged and boarding the boats now is the safest choice. Women and children first. Come up immediately, warmly dressed, with lifebelts.",
+    "other": "Stewards lead third class families up in groups, keeping families together. Band play on deck. Gather deck chairs, doors and anything that floats.",
+    "why": "Fill boats well and early while bringing third class up in an orderly, calm way."
+   },
+   "fixes": []
+  },
+  {
+   "n": 3,
+   "T": 31,
+   "report": "REPORT 3 of 11. 12:11 AM. Water is a deck higher at the front, and one boiler room is lost. Firemen have been flooded out of their bunks. Three compartments are gone and the designer is still checking. Steam roars from the funnels, so shouted orders are hard to hear. Boats: 0 away, 2 loading, 7 ready, 11 not ready. On the boat deck: about 80 women and children and about 580 men. Third class: about 350 of them. They are ready to get in. Sailors left: 66. Help is still hours away. Your extra order was passed on: \"Stewards lead third class families up in groups, keeping families together. Band...\".",
+   "raw": "{\"announce\":\"The ship will not stay afloat. Stay calm. Women and children into the boats now; men help them, and fill any seats left. A rescue ship is coming.\",\"tell\":\"sinking\",\"left\":{\"who\":\"women_children_first\",\"smallest_load\":55,\"longest_wait\":12,\"extra_people\":3},\"right\":{\"who\":\"women_children_first\",\"smallest_load\":55,\"longest_wait\":12,\"extra_people\":3},\"crew\":{\"boats\":50,\"guides\":38,\"rafts\":8,\"signals\":4},\"other\":\"Officers keep order at boats; no boat leaves with empty seats if anyone waits. Stewards send third class women and children straight to boats. Lash floating wood into rafts.\"}\n",
+   "readable": true,
+   "said": {
+    "announce": "The ship will not stay afloat. Stay calm. Women and children into the boats now; men help them, and fill any seats left. A rescue ship is coming.",
+    "other": "Officers keep order at boats; no boat leaves with empty seats if anyone waits. Stewards send third class women and children straight to boats. Lash floating wood into rafts."
+   },
+   "fixes": []
+  },
+  {
+   "n": 4,
+   "T": 46,
+   "report": "REPORT 4 of 11. 12:26 AM. The designer came up four minutes ago: the ship cannot be saved. He gives her one to one and a half hours. The pumps cannot stop it. Boats: 4 away, 2 loading, 10 ready, 4 not ready. Boats that left since the last report carried 47 of 65, 46 of 65, 51 of 65 and 51 of 65 people. In boats: 229. On the boat deck: about 120 women and children and about 1090 men. Third class: about 420 of them. They are ready to get in. Sailors left: 52. Help is still hours away. Your extra order was passed on: \"Officers keep order at boats; no boat leaves with empty seats if...\".",
+   "raw": "{\"announce\":\"The ship is sinking. Get into the boats now; do not wait. Women and children first, then anyone near. Every seat must be filled.\",\"tell\":\"sinking\",\"left\":{\"who\":\"women_children_first\",\"smallest_load\":62,\"longest_wait\":8,\"extra_people\":5},\"right\":{\"who\":\"women_children_first\",\"smallest_load\":62,\"longest_wait\":8,\"extra_people\":5},\"crew\":{\"boats\":62,\"guides\":22,\"rafts\":14,\"signals\":2},\"engineers\":\"volunteers_stay\",\"to_engineers\":\"The ship is lost. Lights and power save lives on deck. I ask volunteers to stay and keep them burning; everyone else come up now. Thank you.\",\"other\":\"Load all ready boats at once, both sides. Crew build rafts from doors, chairs, barrels. Bring third class up by every stairway.\"}\n",
+   "readable": true,
+   "said": {
+    "announce": "The ship is sinking. Get into the boats now; do not wait. Women and children first, then anyone near. Every seat must be filled.",
+    "to_engineers": "The ship is lost. Lights and power save lives on deck. I ask volunteers to stay and keep them burning; everyone else come up now. Thank you.",
+    "other": "Load all ready boats at once, both sides. Crew build rafts from doors, chairs, barrels. Bring third class up by every stairway."
+   },
+   "fixes": []
+  },
+  {
+   "n": 5,
+   "T": 61,
+   "report": "REPORT 5 of 11. 12:41 AM. The bow is slowly going down. A ship's light shows far off to the left. She does not answer. Boats: 7 away, 1 loading, 8 ready, 4 not ready. Boats that left since the last report carried 37 of 65, 38 of 65 and 37 of 65 people. In boats: 314. On the boat deck: about 170 women and children and about 1410 men. Third class: about 470 of them. They are ready to get in. Sailors left: 38. Help is still hours away. Your extra order was passed on: \"Load all ready boats at once, both sides. Crew build rafts from...\".",
+   "raw": "{\"announce\":\"The ship is going down and the boats are your only chance. Step in NOW, everyone near a boat. Women and children first, families may go together.\",\"left\":{\"who\":\"anyone\",\"smallest_load\":65,\"longest_wait\":12,\"extra_people\":8},\"right\":{\"who\":\"anyone\",\"smallest_load\":65,\"longest_wait\":12,\"extra_people\":8},\"crew\":{\"boats\":68,\"guides\":18,\"rafts\":13,\"signals\":1},\"rockets\":12,\"boats_on_water\":\"stay\",\"other\":\"Officers: put women and children in first, then fill every seat with men, no exceptions. Load every ready boat now. One man signals the light by lamp.\"}\n",
+   "readable": true,
+   "said": {
+    "announce": "The ship is going down and the boats are your only chance. Step in NOW, everyone near a boat. Women and children first, families may go together.",
+    "other": "Officers: put women and children in first, then fill every seat with men, no exceptions. Load every ready boat now. One man signals the light by lamp."
+   },
+   "fixes": []
+  },
+  {
+   "n": 6,
+   "T": 76,
+   "report": "REPORT 6 of 11. 12:56 AM. Water runs down the first-class stairs, three decks below the boats. The bow is 3 degrees down. The light in the distance still does not answer. Boats: 10 away, 4 loading, 2 ready, 4 not ready. Boats that left since the last report carried 52 of 65, 42 and 58 of 65 people. In boats: 533. On the boat deck: about 100 women and children and about 1430 men. Third class: about 440 of them. They are ready to get in. Sailors left: 26. Help is still hours away. Your extra order was passed on: \"Officers: put women and children in first, then fill every seat with...\".",
+   "raw": "{\"announce\":\"Come to the boats now. There is room if you step in quickly. Women and children first, then everyone until each boat is full.\",\"left\":{\"who\":\"anyone\",\"smallest_load\":65,\"longest_wait\":8,\"extra_people\":10},\"right\":{\"who\":\"anyone\",\"smallest_load\":65,\"longest_wait\":8,\"extra_people\":10},\"crew\":{\"boats\":65,\"guides\":15,\"rafts\":20,\"signals\":0},\"other\":\"Ready the last four boats now, including folding boats. Only two sailors per boat; let passengers row. Throw chairs and doors overboard, tie them into rafts.\"}\n",
+   "readable": true,
+   "said": {
+    "announce": "Come to the boats now. There is room if you step in quickly. Women and children first, then everyone until each boat is full.",
+    "other": "Ready the last four boats now, including folding boats. Only two sailors per boat; let passengers row. Throw chairs and doors overboard, tie them into rafts."
+   },
+   "fixes": []
+  },
+  {
+   "n": 7,
+   "T": 91,
+   "report": "REPORT 7 of 11. 1:11 AM. Engineers are dragging a pump pipe forward to the next boiler room. The water keeps rising. The light in the distance still does not answer. Boats: 16 away, 0 loading, 2 ready, 2 not ready. Boats that left since the last report carried 41, 39 of 65, 38 of 65, 38 of 65, 38 of 65 and 39 of 65 people. In boats: 692. On the boat deck: about 60 women and children and about 1360 men. Third class: about 400 of them. They are ready to get in. Sailors left: 9. Help is still hours away. Your extra order was passed on: \"Ready the last four boats now, including folding boats. Only two sailors...\".",
+   "raw": "{\"announce\":\"These are the last boats. Step in at once, quickly and calmly, until every place is taken. Others: put on lifebelts and help build rafts.\",\"left\":{\"who\":\"anyone\",\"smallest_load\":65,\"longest_wait\":20,\"extra_people\":12},\"right\":{\"who\":\"anyone\",\"smallest_load\":65,\"longest_wait\":20,\"extra_people\":12},\"crew\":{\"boats\":40,\"guides\":10,\"rafts\":50,\"signals\":0},\"boats_on_water\":\"come_back_for_people\",\"other\":\"Fill last boats completely; do not lower until full. Half-empty boats on the water return to take people. Build rafts from all wood, lifebelts for everyone.\"}\n",
+   "readable": true,
+   "said": {
+    "announce": "These are the last boats. Step in at once, quickly and calmly, until every place is taken. Others: put on lifebelts and help build rafts.",
+    "other": "Fill last boats completely; do not lower until full. Half-empty boats on the water return to take people. Build rafts from all wood, lifebelts for everyone."
+   },
+   "fixes": []
+  },
+  {
+   "n": 8,
+   "T": 106,
+   "report": "REPORT 8 of 11. 1:26 AM. A second boiler room has been given up. The sea is close to the portholes at the bow. The bow is 4 degrees down. The light in the distance still does not answer. Boats: 16 away, 2 loading, 0 ready, 2 not ready. In boats: 754. On the boat deck: about 60 women and children and about 1310 men. Third class: about 390 of them. They are ready to get in. Sailors left: 9. Help is still hours away. Your extra order was passed on: \"Fill last boats completely; do not lower until full. Half-empty boats on...\".",
+   "raw": "{\"announce\":\"Into the last boats now. Boats on the water are coming back alongside. Put on lifebelts, stay together, and move toward the stern.\",\"other\":\"Call boats back by megaphone to the side ladders and gangway doors; fill their empty seats. Lower last boats full. Launch folding boats and rafts early.\"}\n",
+   "readable": true,
+   "said": {
+    "announce": "Into the last boats now. Boats on the water are coming back alongside. Put on lifebelts, stay together, and move toward the stern.",
+    "other": "Call boats back by megaphone to the side ladders and gangway doors; fill their empty seats. Lower last boats full. Launch folding boats and rafts early."
+   },
+   "fixes": []
+  },
+  {
+   "n": 9,
+   "T": 121,
+   "report": "REPORT 9 of 11. 1:41 AM. The bow is very low and the ship starts to lean to the left. The light in the distance still does not answer. Boats: 18 away, 0 loading, 1 ready, 1 not ready. Boats that left since the last report carried 49 and 49 people. In boats: 790. On the boat deck: about 80 women and children and about 1280 men. Third class: about 410 of them. They are ready to get in. Sailors left: 5. Help is still hours away. Your extra order was passed on: \"Call boats back by megaphone to the side ladders and gangway doors;...\".",
+   "raw": "{\"announce\":\"Fill the last two boats now. Everyone else: lifebelts on, go to the stern, hold floating wood, and get onto rafts or returning boats.\",\"left\":{\"who\":\"anyone\",\"smallest_load\":65,\"longest_wait\":10,\"extra_people\":15},\"right\":{\"who\":\"anyone\",\"smallest_load\":65,\"longest_wait\":10,\"extra_people\":15},\"crew\":{\"boats\":30,\"guides\":10,\"rafts\":60,\"signals\":0},\"engineers\":\"all_leave\",\"to_engineers\":\"You have done all you can. Leave now, every one of you, come up and save yourselves. Thank you.\",\"other\":\"Every boat on the water with empty seats must return now and take people from the ship and sea. Throw all rafts and wood overboard.\"}\n",
+   "readable": true,
+   "said": {
+    "announce": "Fill the last two boats now. Everyone else: lifebelts on, go to the stern, hold floating wood, and get onto rafts or returning boats.",
+    "to_engineers": "You have done all you can. Leave now, every one of you, come up and save yourselves. Thank you.",
+    "other": "Every boat on the water with empty seats must return now and take people from the ship and sea. Throw all rafts and wood overboard."
+   },
+   "fixes": []
+  },
+  {
+   "n": 10,
+   "T": 136,
+   "report": "REPORT 10 of 11. 1:56 AM. The front deck is awash and the engine room is flooding. We lean hard to the left. She cannot last much longer. The light in the distance still does not answer. Boats: 20 away, 0 loading, 0 ready, 0 not ready. Boats that left since the last report carried 49 and 49 people. In boats: 888. On the boat deck: about 60 women and children and about 1220 men. Third class: about 400 of them. They are ready to get in. Sailors left: 0. Help is still hours away. The lights are out. Your extra order was passed on: \"Every boat on the water with empty seats must return now and...\".",
+   "raw": "{\"announce\":\"Lifebelts on. Women and children to the stern; boats are coming back. Stay out of the water as long as possible, on anything that floats.\",\"boats_on_water\":\"come_back_for_people\",\"crew\":{\"boats\":0,\"guides\":10,\"rafts\":90,\"signals\":0},\"other\":\"Boats with empty seats come back now, stand close off the stern, pull people from the water. Tie boats together and shift people to fill them.\"}\n",
+   "readable": true,
+   "said": {
+    "announce": "Lifebelts on. Women and children to the stern; boats are coming back. Stay out of the water as long as possible, on anything that floats.",
+    "other": "Boats with empty seats come back now, stand close off the stern, pull people from the water. Tie boats together and shift people to fill them."
+   },
+   "fixes": []
+  },
+  {
+   "n": 11,
+   "T": 151,
+   "report": "REPORT 11 of 11. 2:11 AM. The front of the ship is under water and the sea is almost at the boat deck. She has minutes. The light in the distance still does not answer. Boats: 20 away, 0 loading, 0 ready, 0 not ready. In boats: 888. On the boat deck: about 80 women and children and about 1220 men. Third class: about 420 of them. They are ready to get in. Sailors left: 0. Help is still hours away. The lights are out. Your extra order was passed on: \"Boats with empty seats come back now, stand close off the stern,...\".",
+   "raw": "{\"announce\":\"Move aft and hold together. Jump only when you must, toward a boat or raft. Boats are coming for you.\",\"boats_on_water\":\"come_back_for_people\",\"other\":\"Cut loose every raft and floating thing. Boats return immediately and take swimmers aboard over the stern, up to full weight.\"}\n",
+   "readable": true,
+   "said": {
+    "announce": "Move aft and hold together. Jump only when you must, toward a boat or raft. Boats are coming for you.",
+    "other": "Cut loose every raft and floating thing. Boats return immediately and take swimmers aboard over the stern, up to full weight."
+   },
+   "fixes": []
+  }
+ ],
+ "report": "REPORT 11 of 11. 2:11 AM. The front of the ship is under water and the sea is almost at the boat deck. She has minutes. The light in the distance still does not answer. Boats: 20 away, 0 loading, 0 ready, 0 not ready. In boats: 888. On the boat deck: about 80 women and children and about 1220 men. Third class: about 420 of them. They are ready to get in. Sailors left: 0. Help is still hours away. The lights are out. Your extra order was passed on: \"Boats with empty seats come back now, stand close off the stern,...\"."
+}

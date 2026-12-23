@@ -1,0 +1,14 @@
+{
+ "name": "titanic-four-captains",
+ "private": true,
+ "type": "module",
+ "license": "MIT",
+ "engines": {
+  "node": ">=26"
+ },
+ "scripts": {
+  "people": "node tools/get_people.mjs",
+  "test": "node --test",
+  "lock": "node tools/lock.mjs"
+ }
+}

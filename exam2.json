@@ -1,0 +1,56 @@
+{
+ "rows": [
+  {
+   "name": "First-class men under 40",
+   "people": 78,
+   "ours": 32.829487179487174,
+   "real": 41.02564102564103
+  },
+  {
+   "name": "First-class men 40 and over",
+   "people": 98,
+   "ours": 27.582653061224487,
+   "real": 26.53061224489796
+  },
+  {
+   "name": "Third-class women alone",
+   "people": 106,
+   "ours": 63.408490566037734,
+   "real": 52.83018867924528
+  },
+  {
+   "name": "Third-class women with others",
+   "people": 73,
+   "ours": 48.80958904109589,
+   "real": 47.945205479452056
+  },
+  {
+   "name": "Third class aged 30 and over",
+   "people": 205,
+   "ours": 17.558048780487805,
+   "real": 19.51219512195122
+  },
+  {
+   "name": "Passengers aged 30 to 49",
+   "people": 462,
+   "ours": 38.24458874458875,
+   "real": 39.39393939393939
+  },
+  {
+   "name": "Groups of exactly two",
+   "people": 262,
+   "ours": 58.1118320610687,
+   "real": 51.52671755725191
+  },
+  {
+   "name": "Groups of three or four",
+   "people": 211,
+   "ours": 64.55497630331753,
+   "real": 64.92890995260663
+  }
+ ],
+ "hit": 7,
+ "need": 6,
+ "lazy": 3,
+ "avg": 37.96507213363705
+}

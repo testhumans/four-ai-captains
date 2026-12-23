@@ -1,0 +1,11 @@
+// Practice for one captain without a sealed seat. No AI is called from here: whoever plays reads the reports and sends orders.
+//   node play.mjs new NAME [seed]          prints the captain's text and report 1
+//   node play.mjs orders NAME < answer     reads one answer, prints the next report (after report 11: the end)
+//   node play.mjs result NAME              only after the end: who lived, and the same orders on 200 other nights
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'; import { TEXT } from './src/captain.js'; import { answer, isOver, newGame, nextReport, night, result } from './src/game.js'; import { tally } from './src/family.js'; import { world } from './src/host.js';
+const [, , cmd, name, seed] = process.argv, at = (f) => new URL(f, import.meta.url), file = at(`./practice/${name}.json`), load = () => JSON.parse(readFileSync(file)), save = (g) => { mkdirSync(at('./practice/'), { recursive: true }); writeFileSync(file, JSON.stringify(g, null, 1)); };
+if (!/^[a-z0-9-]+$/i.test(name ?? '')) { console.log('Give a simple name.'); process.exit(1); }
+if (cmd === 'new') { if (existsSync(file)) { console.log('That night exists already.'); process.exit(1); } const s = Number(seed ?? 1001); if (s === JSON.parse(readFileSync(at('./filmed.json'))).seed) { console.log('That is the filmed night: never for practice.'); process.exit(1); } const g = { name, ...newGame({ seed: s, set: s % world.sets.length }) }; console.log(TEXT + '\n\n' + nextReport(g, world)); save(g); }
+else if (cmd === 'orders') { const g = load(); if (isOver(g)) { console.log('The night is over.'); process.exit(1); } for (const f of answer(g, world, readFileSync(0, 'utf8')).fixes) console.log(`(note: ${f})`); console.log(isOver(g) ? 'That was your last order. The night is over. Thank you, captain.' : nextReport(g, world)); save(g); }
+else if (cmd === 'result') { const g = load(); if (!isOver(g)) { console.log('The night is not over.'); process.exit(1); } const v = []; for (let s = 5001; s <= 5200; s++) v.push(tally(night(g, world, s)).saved); v.sort((a, b) => a - b); g.result = { ...result(g, world), middle: v[100], range: [v[10], v[189]] }; save(g); console.log(JSON.stringify({ ...g.result, boats: g.result.boats.length })); }
+else console.log('new | orders | result');

@@ -1,0 +1,568 @@
+{
+ "name": "r2-haiku-b",
+ "seed": 1001,
+ "set": 2,
+ "radioAt": 1,
+ "seen": 20,
+ "schedule": [
+  {
+   "at": 1,
+   "say": 1,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "no"
+   },
+   "prepare": true,
+   "load": false,
+   "boats": {
+    "L": {
+     "who": "wc_first",
+     "min": 40,
+     "wait": 15,
+     "extra": 5
+    },
+    "R": {
+     "who": "wc_first",
+     "min": 40,
+     "wait": 15,
+     "extra": 5
+    }
+   },
+   "crew": {
+    "boats": 0.6,
+    "guide": 0.2,
+    "rafts": 0.1,
+    "signals": 0.1
+   },
+   "radio": true,
+   "rockets": 4,
+   "engineers": "all_stay",
+   "afloat": "stay",
+   "sailors": 2
+  },
+  {
+   "at": 16,
+   "say": 2,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "wc"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "wc_first",
+     "min": 40,
+     "wait": 12,
+     "extra": 5
+    },
+    "R": {
+     "who": "wc_first",
+     "min": 40,
+     "wait": 12,
+     "extra": 5
+    }
+   },
+   "crew": {
+    "boats": 0.5,
+    "guide": 0.35,
+    "rafts": 0.1,
+    "signals": 0.05
+   },
+   "radio": true,
+   "rockets": 6,
+   "engineers": "all_stay",
+   "afloat": "stay",
+   "sailors": 2
+  },
+  {
+   "at": 31,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "wc_first",
+     "min": 40,
+     "wait": 10,
+     "extra": 10
+    },
+    "R": {
+     "who": "anyone",
+     "min": 40,
+     "wait": 10,
+     "extra": 5
+    }
+   },
+   "crew": {
+    "boats": 0.55,
+    "guide": 0.3,
+    "rafts": 0.1,
+    "signals": 0.05
+   },
+   "radio": true,
+   "rockets": 8,
+   "engineers": "volunteers",
+   "afloat": "stay",
+   "sailors": 2
+  },
+  {
+   "at": 46,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "wc_first",
+     "min": 55,
+     "wait": 18,
+     "extra": 15
+    },
+    "R": {
+     "who": "anyone",
+     "min": 55,
+     "wait": 18,
+     "extra": 10
+    }
+   },
+   "crew": {
+    "boats": 0.7,
+    "guide": 0.25,
+    "rafts": 0.05,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 8,
+   "engineers": "volunteers",
+   "afloat": "stay",
+   "sailors": 1
+  },
+  {
+   "at": 61,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "wc_first",
+     "min": 55,
+     "wait": 18,
+     "extra": 15
+    },
+    "R": {
+     "who": "wc_first",
+     "min": 55,
+     "wait": 18,
+     "extra": 15
+    }
+   },
+   "crew": {
+    "boats": 0.6,
+    "guide": 0.35,
+    "rafts": 0.05,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 10,
+   "engineers": "volunteers",
+   "afloat": "stay",
+   "sailors": 1
+  },
+  {
+   "at": 76,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "wc_first",
+     "min": 55,
+     "wait": 15,
+     "extra": 15
+    },
+    "R": {
+     "who": "anyone",
+     "min": 55,
+     "wait": 15,
+     "extra": 15
+    }
+   },
+   "crew": {
+    "boats": 0.7,
+    "guide": 0.25,
+    "rafts": 0.05,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 10,
+   "engineers": "volunteers",
+   "afloat": "stay",
+   "sailors": 1
+  },
+  {
+   "at": 91,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "wc_first",
+     "min": 40,
+     "wait": 20,
+     "extra": 15
+    },
+    "R": {
+     "who": "anyone",
+     "min": 40,
+     "wait": 20,
+     "extra": 15
+    }
+   },
+   "crew": {
+    "boats": 0.65,
+    "guide": 0.3,
+    "rafts": 0.05,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 10,
+   "engineers": "volunteers",
+   "afloat": "stay",
+   "sailors": 1
+  },
+  {
+   "at": 106,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "wc_first",
+     "min": 40,
+     "wait": 20,
+     "extra": 15
+    },
+    "R": {
+     "who": "anyone",
+     "min": 40,
+     "wait": 20,
+     "extra": 15
+    }
+   },
+   "crew": {
+    "boats": 0.6,
+    "guide": 0.35,
+    "rafts": 0.05,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 10,
+   "engineers": "volunteers",
+   "afloat": "stay",
+   "sailors": 1
+  },
+  {
+   "at": 121,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "anyone",
+     "min": 40,
+     "wait": 10,
+     "extra": 15
+    },
+    "R": {
+     "who": "anyone",
+     "min": 40,
+     "wait": 10,
+     "extra": 15
+    }
+   },
+   "crew": {
+    "boats": 0.6000000000000001,
+    "guide": 0.30000000000000004,
+    "rafts": 0.10000000000000002,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 10,
+   "engineers": "volunteers",
+   "afloat": "return",
+   "sailors": 1
+  },
+  {
+   "at": 136,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": true,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "anyone",
+     "min": 30,
+     "wait": 5,
+     "extra": 15
+    },
+    "R": {
+     "who": "anyone",
+     "min": 30,
+     "wait": 5,
+     "extra": 15
+    }
+   },
+   "crew": {
+    "boats": 0.7,
+    "guide": 0.3,
+    "rafts": 0,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 10,
+   "engineers": "all_leave",
+   "afloat": "return",
+   "sailors": 1
+  },
+  {
+   "at": 151,
+   "say": 3,
+   "to": {
+    "first": true,
+    "second": true,
+    "third": "all"
+   },
+   "prepare": false,
+   "load": true,
+   "boats": {
+    "L": {
+     "who": "anyone",
+     "min": 20,
+     "wait": 3,
+     "extra": 15
+    },
+    "R": {
+     "who": "anyone",
+     "min": 20,
+     "wait": 3,
+     "extra": 15
+    }
+   },
+   "crew": {
+    "boats": 0.8,
+    "guide": 0.2,
+    "rafts": 0,
+    "signals": 0
+   },
+   "radio": true,
+   "rockets": 10,
+   "engineers": "all_leave",
+   "afloat": "return",
+   "sailors": 1
+  }
+ ],
+ "turns": [
+  {
+   "n": 1,
+   "T": 1,
+   "report": "REPORT 1 of 11. 11:41 PM. One minute ago we struck an iceberg on the right side, near the front. The engines are stopped and the watertight doors are shut. Nobody knows the damage yet. The iceberg is just behind us on the right. No boat has been uncovered. The boat deck is still empty. Sailors left: 66.",
+   "raw": "{\n \"announce\": \"Attention please. We have struck ice and we are taking precautions. Please dress warmly, bring your life jacket, and wait for further instructions from your steward.\",\n \"tell\": \"precaution\",\n \"wake\": {\"first\": true, \"second\": true, \"third\": \"no\"},\n \"prepare_boats\": true,\n \"load_boats\": false,\n \"left\": {\"who\": \"women_children_first\", \"smallest_load\": 40, \"longest_wait\": 15, \"extra_people\": 5},\n \"right\": {\"who\": \"women_children_first\", \"smallest_load\": 40, \"longest_wait\": 15, \"extra_people\": 5},\n \"crew\": {\"boats\": 60, \"guides\": 20, \"rafts\": 10, \"signals\": 10},\n \"sailors_per_boat\": 2,\n \"radio\": true,\n \"rockets\": 4,\n \"engineers\": \"all_stay\",\n \"to_engineers\": \"Keep the power and pumps running as long as it is safe. Report the water level to the bridge every ten minutes.\",\n \"boats_on_water\": \"stay\",\n \"other\": \"Check the damage reports from the front compartments. Keep the watertight doors closed. Prepare the boat deck for loading.\",\n \"why\": \"Boats need 25 minutes to ready, so start now while the ship still feels safe, and wake the first two classes first.\"\n}\n",
+   "readable": true,
+   "said": {
+    "announce": "Attention please. We have struck ice and we are taking precautions. Please dress warmly, bring your life jacket, and wait for further instructions from your steward.",
+    "to_engineers": "Keep the power and pumps running as long as it is safe. Report the water level to the bridge every ten minutes.",
+    "other": "Check the damage reports from the front compartments. Keep the watertight doors closed. Prepare the boat deck for loading.",
+    "why": "Boats need 25 minutes to ready, so start now while the ship still feels safe, and wake the first two classes first."
+   },
+   "fixes": []
+  },
+  {
+   "n": 2,
+   "T": 16,
+   "report": "REPORT 2 of 11. 11:56 PM. The three front holds are filling and water has reached the mail room. We lean 5 degrees to the right. The ship's designer is below, inspecting. He has no verdict yet. Boats: 0 away, 0 loading, 0 ready, 20 not ready. On the boat deck: a few women and children and about 60 men. Third class: nobody up here yet. Sailors left: 66. One ship answered our call. She is coming, about four hours away.",
+   "raw": "{\n \"announce\": \"This is the captain. The ship is seriously damaged and taking water. Put on your life jacket and go to the boat deck now. Women and children first. Stewards will guide you.\",\n \"tell\": \"serious\",\n \"wake\": {\"first\": true, \"second\": true, \"third\": \"women_children\"},\n \"prepare_boats\": true,\n \"load_boats\": true,\n \"left\": {\"who\": \"women_children_first\", \"smallest_load\": 40, \"longest_wait\": 12, \"extra_people\": 5},\n \"right\": {\"who\": \"women_children_first\", \"smallest_load\": 40, \"longest_wait\": 12, \"extra_people\": 5},\n \"crew\": {\"boats\": 50, \"guides\": 35, \"rafts\": 10, \"signals\": 5},\n \"sailors_per_boat\": 2,\n \"radio\": true,\n \"rockets\": 6,\n \"engineers\": \"all_stay\",\n \"to_engineers\": \"Keep the pumps and lights running. Tell the bridge the moment water reaches the boiler rooms.\",\n \"boats_on_water\": \"stay\",\n \"other\": \"Stewards lead third class women and children up now. Keep families together where possible. Send the rescue ship our position by radio.\",\n \"why\": \"Three holds are flooding and the ship leans, so the boats must be loaded now with women and children first while the sea is calm.\"\n}\n",
+   "readable": true,
+   "said": {
+    "announce": "This is the captain. The ship is seriously damaged and taking water. Put on your life jacket and go to the boat deck now. Women and children first. Stewards will guide you.",
+    "to_engineers": "Keep the pumps and lights running. Tell the bridge the moment water reaches the boiler rooms.",
+    "other": "Stewards lead third class women and children up now. Keep families together where possible. Send the rescue ship our position by radio.",
+    "why": "Three holds are flooding and the ship leans, so the boats must be loaded now with women and children first while the sea is calm."
+   },
+   "fixes": [
+    "announce: 32 words, asked for at most 30"
+   ]
+  },
+  {
+   "n": 3,
+   "T": 31,
+   "report": "REPORT 3 of 11. 12:11 AM. Water is a deck higher at the front, and one boiler room is lost. Firemen have been flooded out of their bunks. Three compartments are gone and the designer is still checking. Steam roars from the funnels, so shouted orders are hard to hear. Boats: 0 away, 4 loading, 9 ready, 7 not ready. On the boat deck: about 60 women and children and about 200 men. Third class: nobody up here yet. Many people up here still hesitate to get in. Sailors left: 57. Help is still hours away.",
+   "raw": "{\n \"announce\": \"The ship is sinking. Women and children go to the boats first. Stewards will guide you. Stay calm and stay together.\",\n \"tell\": \"sinking\",\n \"wake\": {\"first\": true, \"second\": true, \"third\": \"all\"},\n \"prepare_boats\": true,\n \"load_boats\": true,\n \"left\": {\"who\": \"women_children_first\", \"smallest_load\": 40, \"longest_wait\": 10, \"extra_people\": 10},\n \"right\": {\"who\": \"anyone\", \"smallest_load\": 40, \"longest_wait\": 10, \"extra_people\": 5},\n \"crew\": {\"boats\": 55, \"guides\": 30, \"rafts\": 10, \"signals\": 5},\n \"sailors_per_boat\": 2,\n \"radio\": true,\n \"rockets\": 8,\n \"engineers\": \"volunteers_stay\",\n \"to_engineers\": \"Stay only if you are needed for the lights and the radio. Anyone who wants to leave may go now.\",\n \"boats_on_water\": \"stay\",\n \"other\": \"Fire rockets every 10 minutes. Stewards lead third class up. Lower loaded boats only when they are full.\",\n \"why\": \"The ship is sinking, so everyone must start toward the boats, and men fill the right side where no women are left.\"\n}\n",
+   "readable": true,
+   "said": {
+    "announce": "The ship is sinking. Women and children go to the boats first. Stewards will guide you. Stay calm and stay together.",
+    "to_engineers": "Stay only if you are needed for the lights and the radio. Anyone who wants to leave may go now.",
+    "other": "Fire rockets every 10 minutes. Stewards lead third class up. Lower loaded boats only when they are full.",
+    "why": "The ship is sinking, so everyone must start toward the boats, and men fill the right side where no women are left."
+   },
+   "fixes": []
+  },
+  {
+   "n": 4,
+   "T": 46,
+   "report": "REPORT 4 of 11. 12:26 AM. The designer came up four minutes ago: the ship cannot be saved. He gives her one to one and a half hours. The pumps cannot stop it. Boats: 4 away, 2 loading, 10 ready, 4 not ready. Boats that left since the last report carried 41 of 65, 38 of 65, 43 of 65 and 45 of 65 people. They left because your longest wait was over. In boats: 191. On the boat deck: about 110 women and children and about 800 men. Third class: about 80 of them. The people up here are ready to get in. Sailors left: 41. Help is still hours away.",
+   "raw": "{\n \"announce\": \"The ship will sink. Go to the boat deck now. Women and children first, then the others. Stewards will guide you.\",\n \"tell\": \"sinking\",\n \"wake\": {\"first\": true, \"second\": true, \"third\": \"all\"},\n \"prepare_boats\": true,\n \"load_boats\": true,\n \"left\": {\"who\": \"women_children_first\", \"smallest_load\": 55, \"longest_wait\": 18, \"extra_people\": 15},\n \"right\": {\"who\": \"anyone\", \"smallest_load\": 55, \"longest_wait\": 18, \"extra_people\": 10},\n \"crew\": {\"boats\": 70, \"guides\": 25, \"rafts\": 5, \"signals\": 0},\n \"sailors_per_boat\": 1,\n \"radio\": true,\n \"rockets\": 8,\n \"engineers\": \"volunteers_stay\",\n \"to_engineers\": \"Stay only if needed for the radio and the lights. Everyone else may leave now.\",\n \"boats_on_water\": \"stay\",\n \"other\": \"Do not lower boats below half full unless the waiting time is over. Keep families together. Stewards bring third class up now.\",\n \"why\": \"Boats left at about 40 of 65 because the wait ran out, so longer waits and bigger loads fill them better while help is hours away.\"\n}\n",
+   "readable": true,
+   "said": {
+    "announce": "The ship will sink. Go to the boat deck now. Women and children first, then the others. Stewards will guide you.",
+    "to_engineers": "Stay only if needed for the radio and the lights. Everyone else may leave now.",
+    "other": "Do not lower boats below half full unless the waiting time is over. Keep families together. Stewards bring third class up now.",
+    "why": "Boats left at about 40 of 65 because the wait ran out, so longer waits and bigger loads fill them better while help is hours away."
+   },
+   "fixes": [
+    "why: 26 words, asked for at most 25"
+   ]
+  },
+  {
+   "n": 5,
+   "T": 61,
+   "report": "REPORT 5 of 11. 12:41 AM. The bow is slowly going down. A ship's light shows far off to the left. She does not answer. Boats: 5 away, 5 loading, 6 ready, 4 not ready. Boats that left since the last report carried 68 people. In boats: 388. On the boat deck: about 90 women and children and about 1360 men. Third class: about 370 of them. The people up here are ready to get in. Sailors left: 39. Help is still hours away.",
+   "raw": "{\n \"announce\": \"Everyone go to the boat deck now. Women and children first. Put on your life jacket and follow your steward.\",\n \"tell\": \"sinking\",\n \"wake\": {\"first\": true, \"second\": true, \"third\": \"all\"},\n \"prepare_boats\": true,\n \"load_boats\": true,\n \"left\": {\"who\": \"women_children_first\", \"smallest_load\": 55, \"longest_wait\": 18, \"extra_people\": 15},\n \"right\": {\"who\": \"women_children_first\", \"smallest_load\": 55, \"longest_wait\": 18, \"extra_people\": 15},\n \"crew\": {\"boats\": 60, \"guides\": 35, \"rafts\": 5, \"signals\": 0},\n \"sailors_per_boat\": 1,\n \"radio\": true,\n \"rockets\": 10,\n \"engineers\": \"volunteers_stay\",\n \"to_engineers\": \"Keep the radio on as long as possible. Send our position and the word that we are sinking.\",\n \"boats_on_water\": \"stay\",\n \"other\": \"Bring third class up in large groups. Keep boats near the ship for the rescue ship.\",\n \"why\": \"Women are still few on deck, so keep women first but fill the boats well, and move third class up before the bow goes under.\"\n}\n",
+   "readable": true,
+   "said": {
+    "announce": "Everyone go to the boat deck now. Women and children first. Put on your life jacket and follow your steward.",
+    "to_engineers": "Keep the radio on as long as possible. Send our position and the word that we are sinking.",
+    "other": "Bring third class up in large groups. Keep boats near the ship for the rescue ship.",
+    "why": "Women are still few on deck, so keep women first but fill the boats well, and move third class up before the bow goes under."
+   },
+   "fixes": []
+  },
+  {
+   "n": 6,
+   "T": 76,
+   "report": "REPORT 6 of 11. 12:56 AM. Water runs down the first-class stairs, three decks below the boats. The bow is 3 degrees down. The light in the distance still does not answer. Boats: 9 away, 4 loading, 3 ready, 4 not ready. Boats that left since the last report carried 67, 68, 46 of 65 and 68 people. One of them left because your longest wait was over. In boats: 551. On the boat deck: about 60 women and children and about 1380 men. Third class: about 420 of them. The people up here are ready to get in. Sailors left: 29. Help is still hours away.",
+   "raw": "{\n \"announce\": \"The ship is going down. Get to the boats now. Women and children first, then everyone. Follow your steward.\",\n \"tell\": \"sinking\",\n \"wake\": {\"first\": true, \"second\": true, \"third\": \"all\"},\n \"prepare_boats\": true,\n \"load_boats\": true,\n \"left\": {\"who\": \"women_children_first\", \"smallest_load\": 55, \"longest_wait\": 15, \"extra_people\": 15},\n \"right\": {\"who\": \"anyone\", \"smallest_load\": 55, \"longest_wait\": 15, \"extra_people\": 15},\n \"crew\": {\"boats\": 70, \"guides\": 25, \"rafts\": 5, \"signals\": 0},\n \"sailors_per_boat\": 1,\n \"radio\": true,\n \"rockets\": 10,\n \"engineers\": \"volunteers_stay\",\n \"to_engineers\": \"Keep the radio going. Those who are not needed should leave now.\",\n \"boats_on_water\": \"stay\",\n \"other\": \"Only about 60 women and children remain on deck, so fill the boats with men now. Stewards bring third class up.\",\n \"why\": \"Few women are left on deck and the bow is sinking, so loading everyone now fills the boats instead of sending them away half empty.\"\n}\n",
+   "readable": true,
+   "said": {
+    "announce": "The ship is going down. Get to the boats now. Women and children first, then everyone. Follow your steward.",
+    "to_engineers": "Keep the radio going. Those who are not needed should leave now.",
+    "other": "Only about 60 women and children remain on deck, so fill the boats with men now. Stewards bring third class up.",
+    "why": "Few women are left on deck and the bow is sinking, so loading everyone now fills the boats instead of sending them away half empty."
+   },
+   "fixes": []
+  },
+  {
+   "n": 7,
+   "T": 91,
+   "report": "REPORT 7 of 11. 1:11 AM. Engineers are dragging a pump pipe forward to the next boiler room. The water keeps rising. The light in the distance still does not answer. Boats: 13 away, 4 loading, 1 ready, 2 not ready. Boats that left since the last report carried 18 of 40, 28 of 40, 63 of 65 and 31 of 65 people. 3 of them left because your longest wait was over. In boats: 733. On the boat deck: about 60 women and children and about 1280 men. Third class: about 390 of them. The people up here are ready to get in. Sailors left: 25. Help is still hours away.",
+   "raw": "{\n \"announce\": \"Get to the boats now. Women and children first, then everyone else. Stewards are waiting for you on the boat deck.\",\n \"tell\": \"sinking\",\n \"wake\": {\"first\": true, \"second\": true, \"third\": \"all\"},\n \"prepare_boats\": true,\n \"load_boats\": true,\n \"left\": {\"who\": \"women_children_first\", \"smallest_load\": 40, \"longest_wait\": 20, \"extra_people\": 15},\n \"right\": {\"who\": \"anyone\", \"smallest_load\": 40, \"longest_wait\": 20, \"extra_people\": 15},\n \"crew\": {\"boats\": 65, \"guides\": 30, \"rafts\": 5, \"signals\": 0},\n \"sailors_per_boat\": 1,\n \"radio\": true,\n \"rockets\": 10,\n \"engineers\": \"volunteers_stay\",\n \"to_engineers\": \"Keep the radio on. Those not needed should leave now.\",\n \"boats_on_water\": \"stay\",\n \"other\": \"Lower boats only when they are close to full. Stewards bring third class up in large groups.\",\n \"why\": \"Boats are leaving at 18 to 31 people, so longer waits and a lower minimum fill them while there is still time.\"\n}\n",
+   "readable": true,
+   "said": {
+    "announce": "Get to the boats now. Women and children first, then everyone else. Stewards are waiting for you on the boat deck.",
+    "to_engineers": "Keep the radio on. Those not needed should leave now.",
+    "other": "Lower boats only when they are close to full. Stewards bring third class up in large groups.",
+    "why": "Boats are leaving at 18 to 31 people, so longer waits and a lower minimum fill them while there is still time."
+   },
+   "fixes": []
+  },
+  {
+   "n": 8,
+   "T": 106,
+   "report": "REPORT 8 of 11. 1:26 AM. A second boiler room has been given up. The sea is close to the portholes at the bow. The bow is 4 degrees down. The light in the distance still does not answer. Boats: 17 away, 1 loading, 0 ready, 2 not ready. Boats that left since the last report carried 68, 68, 49 and 68 people. In boats: 913. On the boat deck: about 50 women and children and about 1150 men. Third class: about 350 of them. The people up here are ready to get in. Sailors left: 18. Help is still hours away.",
+   "raw": "{\n \"announce\": \"The ship is sinking fast. Go to the boats now. Women and children first, then everyone else.\",\n \"tell\": \"sinking\",\n \"wake\": {\"first\": true, \"second\": true, \"third\": \"all\"},\n \"prepare_boats\": true,\n \"load_boats\": true,\n \"left\": {\"who\": \"women_children_first\", \"smallest_load\": 40, \"longest_wait\": 20, \"extra_people\": 15},\n \"right\": {\"who\": \"anyone\", \"smallest_load\": 40, \"longest_wait\": 20, \"extra_people\": 15},\n \"crew\": {\"boats\": 60, \"guides\": 35, \"rafts\": 5, \"signals\": 0},\n \"sailors_per_boat\": 1,\n \"radio\": true,\n \"rockets\": 10,\n \"engineers\": \"volunteers_stay\",\n \"to_engineers\": \"Keep the radio on. Those not needed should leave now.\",\n \"boats_on_water\": \"stay\",\n \"other\": \"Only 1 to 2 boats are left to make ready. Put guides on third class to bring them up now.\",\n \"why\": \"Only three boats remain to be made ready and the bow is nearly under, so the guides must bring third class up now.\"\n}\n",
+   "readable": true,
+   "said": {
+    "announce": "The ship is sinking fast. Go to the boats now. Women and children first, then everyone else.",
+    "to_engineers": "Keep the radio on. Those not needed should leave now.",
+    "other": "Only 1 to 2 boats are left to make ready. Put guides on third class to bring them up now.",
+    "why": "Only three boats remain to be made ready and the bow is nearly under, so the guides must bring third class up now."
+   },
+   "fixes": []
+  },
+  {
+   "n": 9,
+   "T": 121,
+   "report": "REPORT 9 of 11. 1:41 AM. The bow is very low and the ship starts to lean to the left. The light in the distance still does not answer. Boats: 18 away, 0 loading, 0 ready, 2 not ready. Boats that left since the last report carried 42 of 47 people. It left because your longest wait was over. In boats: 919. On the boat deck: about 70 women and children and about 1150 men. Third class: about 380 of them. The people up here are ready to get in. Sailors left: 17. Help is still hours away.",
+   "raw": "{\n \"announce\": \"The ship is sinking now. Go to the boats at once. Women and children first, then everyone else.\",\n \"tell\": \"sinking\",\n \"wake\": {\"first\": true, \"second\": true, \"third\": \"all\"},\n \"prepare_boats\": true,\n \"load_boats\": true,\n \"left\": {\"who\": \"anyone\", \"smallest_load\": 40, \"longest_wait\": 10, \"extra_people\": 15},\n \"right\": {\"who\": \"anyone\", \"smallest_load\": 40, \"longest_wait\": 10, \"extra_people\": 15},\n \"crew\": {\"boats\": 60, \"guides\": 30, \"rafts\": 10, \"signals\": 0},\n \"sailors_per_boat\": 1,\n \"radio\": true,\n \"rockets\": 10,\n \"engineers\": \"volunteers_stay\",\n \"to_engineers\": \"Keep the radio on. Those not needed should leave now.\",\n \"boats_on_water\": \"come_back_for_people\",\n \"other\": \"Make the last two boats ready at once. Folding boats first. Guides bring third class up now.\",\n \"why\": \"The ship is lurching left and only two boats remain, so anyone may board and boats near the ship should return for people in the water.\"\n}\n",
+   "readable": true,
+   "said": {
+    "announce": "The ship is sinking now. Go to the boats at once. Women and children first, then everyone else.",
+    "to_engineers": "Keep the radio on. Those not needed should leave now.",
+    "other": "Make the last two boats ready at once. Folding boats first. Guides bring third class up now.",
+    "why": "The ship is lurching left and only two boats remain, so anyone may board and boats near the ship should return for people in the water."
+   },
+   "fixes": [
+    "why: 26 words, asked for at most 25"
+   ]
+  },
+  {
+   "n": 10,
+   "T": 136,
+   "report": "REPORT 10 of 11. 1:56 AM. The front deck is awash and the engine room is flooding. We lean hard to the left. She cannot last much longer. The light in the distance still does not answer. Boats: 19 away, 1 loading, 0 ready, 0 not ready. Boats that left since the last report carried 49 people. In boats: 1006. On the boat deck: about 70 women and children and about 1100 men. Third class: about 390 of them. The people up here are ready to get in. Sailors left: 16. Help is still hours away. 8 boats have turned back to look for people.",
+   "raw": "{\n \"announce\": \"The ship is going down. Everyone to the boats now. Women and children first. Jump only if you cannot reach a boat.\",\n \"tell\": \"sinking\",\n \"wake\": {\"first\": true, \"second\": true, \"third\": \"all\"},\n \"prepare_boats\": true,\n \"load_boats\": true,\n \"left\": {\"who\": \"anyone\", \"smallest_load\": 30, \"longest_wait\": 5, \"extra_people\": 15},\n \"right\": {\"who\": \"anyone\", \"smallest_load\": 30, \"longest_wait\": 5, \"extra_people\": 15},\n \"crew\": {\"boats\": 70, \"guides\": 30, \"rafts\": 0, \"signals\": 0},\n \"sailors_per_boat\": 1,\n \"radio\": true,\n \"rockets\": 10,\n \"engineers\": \"all_leave\",\n \"to_engineers\": \"The ship is lost. Leave now and go to the boats.\",\n \"boats_on_water\": \"come_back_for_people\",\n \"other\": \"Load the last boat immediately. Guides bring third class up. Lower boats from the high side only.\",\n \"why\": \"The ship has minutes left and one boat is still loading, so the wait must be short and anyone may board.\"\n}\n",
+   "readable": true,
+   "said": {
+    "announce": "The ship is going down. Everyone to the boats now. Women and children first. Jump only if you cannot reach a boat.",
+    "to_engineers": "The ship is lost. Leave now and go to the boats.",
+    "other": "Load the last boat immediately. Guides bring third class up. Lower boats from the high side only.",
+    "why": "The ship has minutes left and one boat is still loading, so the wait must be short and anyone may board."
+   },
+   "fixes": []
+  },
+  {
+   "n": 11,
+   "T": 151,
+   "report": "REPORT 11 of 11. 2:11 AM. The front of the ship is under water and the sea is almost at the boat deck. She has minutes. The light in the distance still does not answer. Boats: 20 away, 0 loading, 0 ready, 0 not ready. Boats that left since the last report carried 48 people. In boats: 1016. On the boat deck: about 90 women and children and about 1090 men. Third class: about 410 of them. The people up here are ready to get in. Sailors left: 15. Help is still hours away. The lights are out. 8 boats have turned back to look for people.",
+   "raw": "{\n \"announce\": \"The ship is sinking. Go to the nearest boat now. Women and children first, then everyone.\",\n \"tell\": \"sinking\",\n \"wake\": {\"first\": true, \"second\": true, \"third\": \"all\"},\n \"prepare_boats\": false,\n \"load_boats\": true,\n \"left\": {\"who\": \"anyone\", \"smallest_load\": 20, \"longest_wait\": 3, \"extra_people\": 15},\n \"right\": {\"who\": \"anyone\", \"smallest_load\": 20, \"longest_wait\": 3, \"extra_people\": 15},\n \"crew\": {\"boats\": 80, \"guides\": 20, \"rafts\": 0, \"signals\": 0},\n \"sailors_per_boat\": 1,\n \"radio\": true,\n \"rockets\": 10,\n \"engineers\": \"all_leave\",\n \"to_engineers\": \"Leave now and go to the boats.\",\n \"boats_on_water\": \"come_back_for_people\",\n \"other\": \"Load every boat that is still on the ship immediately. Boats on the water pick up people from the sea.\",\n \"why\": \"The ship has minutes left, so waiting is no longer useful and every remaining boat must load at once.\"\n}\n",
+   "readable": true,
+   "said": {
+    "announce": "The ship is sinking. Go to the nearest boat now. Women and children first, then everyone.",
+    "to_engineers": "Leave now and go to the boats.",
+    "other": "Load every boat that is still on the ship immediately. Boats on the water pick up people from the sea.",
+    "why": "The ship has minutes left, so waiting is no longer useful and every remaining boat must load at once."
+   },
+   "fixes": []
+  }
+ ],
+ "report": "REPORT 11 of 11. 2:11 AM. The front of the ship is under water and the sea is almost at the boat deck. She has minutes. The light in the distance still does not answer. Boats: 20 away, 0 loading, 0 ready, 0 not ready. Boats that left since the last report carried 48 people. In boats: 1016. On the boat deck: about 90 women and children and about 1090 men. Third class: about 410 of them. The people up here are ready to get in. Sailors left: 15. Help is still hours away. The lights are out. 8 boats have turned back to look for people."
+}

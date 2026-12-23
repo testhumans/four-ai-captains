@@ -1,0 +1,20 @@
+# GitHub's own computers fetch the public list and run every check, so nobody has to believe ours.
+name: check
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - run: node tools/get_people.mjs
+      - run: node --test
+      - run: node tools/fingerprint.mjs
+      - run: node tools/lock.mjs
+      - name: 1,000 nights against history (a repeat with fresh nights, nothing changed)
+        run: PARAMS=./params.json FROM=5000 node realnight.mjs check
